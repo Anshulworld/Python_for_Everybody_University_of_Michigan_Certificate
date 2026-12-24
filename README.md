@@ -6,12 +6,12 @@ A curated collection of my verified **Coursera** certificates from the **Python 
 
 ## 📂 Repository Contents
 
+- `Coursera E8O0UWC9CLKW.pdf` — **Main Specialization Certificate** (Python for Everybody)
 - `Coursera B2K5M2XWX6ZA.pdf` — Verified Course Certificate
-- `Coursera E8O0UWC9CLKW.pdf` — Verified Course Certificate
 - `Coursera QLQHP0XHDK10.pdf` — Verified Course Certificate
 - `Coursera X6V6XWGUKCZL.pdf` — Verified Course Certificate
 - `Coursera XA7LM23J26DQ.pdf` — Verified Course Certificate
-- `Coursera XU4HUB0UTWMR.pdf` — Verified Specialization / Course Certificate
+- `Coursera XU4HUB0UTWMR.pdf` — Verified Course Certificate
 - `README.md` — Repository overview and navigation
 
 ---
@@ -22,7 +22,7 @@ A curated collection of my verified **Coursera** certificates from the **Python 
 | :--- | :---: | :---: |
 | **Python for Everybody Specialization** | University of Michigan (Coursera) | ✅ Completed |
 
-*(All individual course certificates and the specialization certificate are uploaded directly in the root directory above.)*
+*(The main specialization certificate and all five individual course certificates are uploaded directly in the root directory above.)*
 
 ---
 
